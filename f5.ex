@@ -28,4 +28,4 @@ IO.puts(Greeter.greet(user1))
 IO.puts(Greeter.greet(user2))
 
 result = Greeter.process_numbers([1, 2, 3, 4, 5])
-IO.inspect(result, label: "Processed Even Numbers")
+IO.inspect(result, label: "Processed Even Numbing")
